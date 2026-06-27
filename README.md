@@ -99,7 +99,7 @@ timestamp: "2026-06-24 08:00"
 ## Instalación vía HACS
 
 1. HACS → ⋮ → Repositorios personalizados
-2. URL: `https://github.com/miplatas/sima_aire_nl` — Categoría: **Integración**
+2. URL: `https://github.com/miplatas/sima-aire-nl` — Categoría: **Integración**
 3. Instalar → Reiniciar HA
 4. Ajustes → Dispositivos y servicios → Agregar → **SIMA Aire Nuevo León**
 
